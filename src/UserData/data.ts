@@ -1,0 +1,62 @@
+export type Person = {
+  name: string
+  age: number
+  phoneNo: string
+  city: string
+  state: string
+  country: string
+}
+
+export const defaultData: Person[] = [
+  { name: 'Alice', age: 24, phoneNo: '9876543210', city: 'Mumbai', state: 'Maharashtra', country: 'India' },
+  { name: 'Bob', age: 27, phoneNo: '9876543211', city: 'Delhi', state: 'Delhi', country: 'India' },
+  { name: 'Charlie', age: 30, phoneNo: '9876543212', city: 'Bangalore', state: 'Karnataka', country: 'India' },
+  { name: 'David', age: 22, phoneNo: '9876543213', city: 'Hyderabad', state: 'Telangana', country: 'India' },
+  { name: 'Eva', age: 28, phoneNo: '9876543214', city: 'Ahmedabad', state: 'Gujarat', country: 'India' },
+  { name: 'Frank', age: 35, phoneNo: '9876543215', city: 'Chennai', state: 'Tamil Nadu', country: 'India' },
+  { name: 'Grace', age: 26, phoneNo: '9876543216', city: 'Kolkata', state: 'West Bengal', country: 'India' },
+  { name: 'Hannah', age: 31, phoneNo: '9876543217', city: 'Surat', state: 'Gujarat', country: 'India' },
+  { name: 'Ian', age: 29, phoneNo: '9876543218', city: 'Pune', state: 'Maharashtra', country: 'India' },
+  { name: 'Jack', age: 33, phoneNo: '9876543219', city: 'Jaipur', state: 'Rajasthan', country: 'India' },
+  { name: 'Kathy', age: 23, phoneNo: '9876543220', city: 'Lucknow', state: 'Uttar Pradesh', country: 'India' },
+  { name: 'Leo', age: 32, phoneNo: '9876543221', city: 'Kanpur', state: 'Uttar Pradesh', country: 'India' },
+  { name: 'Mia', age: 25, phoneNo: '9876543222', city: 'Nagpur', state: 'Maharashtra', country: 'India' },
+  { name: 'Nina', age: 21, phoneNo: '9876543223', city: 'Indore', state: 'Madhya Pradesh', country: 'India' },
+  { name: 'Oscar', age: 36, phoneNo: '9876543224', city: 'Thane', state: 'Maharashtra', country: 'India' },
+  { name: 'Paul', age: 30, phoneNo: '9876543225', city: 'Bhopal', state: 'Madhya Pradesh', country: 'India' },
+  { name: 'Quinn', age: 28, phoneNo: '9876543226', city: 'Visakhapatnam', state: 'Andhra Pradesh', country: 'India' },
+  { name: 'Rachel', age: 27, phoneNo: '9876543227', city: 'Pimpri-Chinchwad', state: 'Maharashtra', country: 'India' },
+  { name: 'Steve', age: 26, phoneNo: '9876543228', city: 'Patna', state: 'Bihar', country: 'India' },
+  { name: 'Tina', age: 24, phoneNo: '9876543229', city: 'Vadodara', state: 'Gujarat', country: 'India' },
+  { name: 'Uma', age: 23, phoneNo: '9876543230', city: 'Ghaziabad', state: 'Uttar Pradesh', country: 'India' },
+  { name: 'Victor', age: 35, phoneNo: '9876543231', city: 'Ludhiana', state: 'Punjab', country: 'India' },
+  { name: 'Wendy', age: 22, phoneNo: '9876543232', city: 'Agra', state: 'Uttar Pradesh', country: 'India' },
+  { name: 'Xander', age: 31, phoneNo: '9876543233', city: 'Nashik', state: 'Maharashtra', country: 'India' },
+  { name: 'Yara', age: 29, phoneNo: '9876543234', city: 'Faridabad', state: 'Haryana', country: 'India' },
+  { name: 'Zack', age: 33, phoneNo: '9876543235', city: 'Meerut', state: 'Uttar Pradesh', country: 'India' },
+  { name: 'Aaron', age: 21, phoneNo: '9876543236', city: 'Rajkot', state: 'Gujarat', country: 'India' },
+  { name: 'Bella', age: 25, phoneNo: '9876543237', city: 'Kalyan-Dombivli', state: 'Maharashtra', country: 'India' },
+  { name: 'Carter', age: 30, phoneNo: '9876543238', city: 'Vasai-Virar', state: 'Maharashtra', country: 'India' },
+  { name: 'Diana', age: 32, phoneNo: '9876543239', city: 'Varanasi', state: 'Uttar Pradesh', country: 'India' },
+  { name: 'Ethan', age: 34, phoneNo: '9876543240', city: 'Srinagar', state: 'Jammu and Kashmir', country: 'India' },
+  { name: 'Fiona', age: 26, phoneNo: '9876543241', city: 'Aurangabad', state: 'Maharashtra', country: 'India' },
+  { name: 'George', age: 28, phoneNo: '9876543242', city: 'Dhanbad', state: 'Jharkhand', country: 'India' },
+  { name: 'Hailey', age: 22, phoneNo: '9876543243', city: 'Amritsar', state: 'Punjab', country: 'India' },
+  { name: 'Isaac', age: 27, phoneNo: '9876543244', city: 'Navi Mumbai', state: 'Maharashtra', country: 'India' },
+  { name: 'Jasmine', age: 24, phoneNo: '9876543245', city: 'Allahabad', state: 'Uttar Pradesh', country: 'India' },
+  { name: 'Kevin', age: 29, phoneNo: '9876543246', city: 'Ranchi', state: 'Jharkhand', country: 'India' },
+  { name: 'Luna', age: 31, phoneNo: '9876543247', city: 'Howrah', state: 'West Bengal', country: 'India' },
+  { name: 'Mason', age: 30, phoneNo: '9876543248', city: 'Coimbatore', state: 'Tamil Nadu', country: 'India' },
+  { name: 'Nora', age: 23, phoneNo: '9876543249', city: 'Jabalpur', state: 'Madhya Pradesh', country: 'India' },
+  { name: 'Owen', age: 25, phoneNo: '9876543250', city: 'Gwalior', state: 'Madhya Pradesh', country: 'India' },
+  { name: 'Penny', age: 26, phoneNo: '9876543251', city: 'Vijayawada', state: 'Andhra Pradesh', country: 'India' },
+  { name: 'Ray', age: 35, phoneNo: '9876543252', city: 'Madurai', state: 'Tamil Nadu', country: 'India' },
+  { name: 'Sophie', age: 21, phoneNo: '9876543253', city: 'Jodhpur', state: 'Rajasthan', country: 'India' },
+  { name: 'Tom', age: 32, phoneNo: '9876543254', city: 'Raipur', state: 'Chhattisgarh', country: 'India' },
+  { name: 'Ursula', age: 33, phoneNo: '9876543255', city: 'Kota', state: 'Rajasthan', country: 'India' },
+  { name: 'Violet', age: 28, phoneNo: '9876543256', city: 'Guwahati', state: 'Assam', country: 'India' },
+  { name: 'Will', age: 27, phoneNo: '9876543257', city: 'Chandigarh', state: 'Chandigarh', country: 'India' },
+  { name: 'Xenia', age: 34, phoneNo: '9876543258', city: 'Solapur', state: 'Maharashtra', country: 'India' },
+  { name: 'Yusuf', age: 30, phoneNo: '9876543259', city: 'Hubli', state: 'Karnataka', country: 'India' },
+  { name: 'Zoe', age: 24, phoneNo: '9876543260', city: 'Mysore', state: 'Karnataka', country: 'India' },
+]
